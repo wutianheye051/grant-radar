@@ -1,19 +1,6 @@
 [
   {
     "source": "jgrants",
-    "external_id": "a0WJ200000CDZzQMAX",
-    "code": "S-00009257",
-    "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（地域再エネ水素ステーション保守点検等支援事業）",
-    "institution": null,
-    "target_area": "全国",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": 2200000,
-    "accepts_from": "2026-06-22T07:00:00Z",
-    "accepts_until": "2026-11-28T09:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZzQMAX"
-  },
-  {
-    "source": "jgrants",
     "external_id": "a0WJ200000CDa1gMAD",
     "code": "S-00009264",
     "title": "令和８年度二酸化炭素排出抑制対策事業費等補助金（運輸部門等の脱炭素化に向けた先進的システム社会実装促進事業のうち、農業機械の電動化促進事業）",
