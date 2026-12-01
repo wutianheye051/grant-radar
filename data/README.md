@@ -1,39 +1,20 @@
 # 受付中の公募一覧
 
-最終更新: 2026-11-30 04:49 (UTC)  
-件数: 152  
-前回からの差分: 新規 1 / 更新 1 / 掲載終了 229
+最終更新: 2026-12-01 12:40 (UTC)  
+件数: 135  
+前回からの差分: 新規 1 / 更新 1 / 掲載終了 246
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
 
 ## 新着
 
-- [【令和９年度・第１回】INPIT外国出願補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003xRGzUAM)（〜2026-12-21）
+- [2026年度～2027年度「脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラムおよび戦略的省エネルギー技術革新プログラムの成果把握および分析業務等」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004H0qvUAC)（〜2026-12-15）
 
 ## すべて
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-11-30 | [【第３回】中東情勢による原材料価格高騰に伴う経営基盤安定化緊急対策事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ohEXUAY) | — | 東京都 | 20,000,000円 |
-| 2026-11-30 | [【令和８年度】働き方改革推進支援助成金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYEGMA5) | — | 全国 | 13,700,000円 |
-| 2026-11-30 | [【山形県】令和8年度やまがた未来くるエネルギー補助金（山形県再生可能エネルギー等設備導入促進事業）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddVMAT) | — | 山形県 | — |
-| 2026-11-30 | [古賀市中小企業等向け太陽光発電設備導入補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYfxMAH) | — | 福岡県 | 4,500,000円 |
-| 2026-11-30 | [埼玉県中小企業等奨学金返還支援事業補助金（令和８年度）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZIAMA5) | — | 埼玉県 | — |
-| 2026-11-30 | [産業車両等の脱炭素化促進事業のうち、港湾における脱炭素化促進事業（二酸化炭素排出抑制対策事業費等補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZ04MAH) | — | 全国 | 100,000,000円 |
-| 2026-11-30 | [産業車両等の脱炭素化促進事業のうち、空港における脱炭素化促進事業① 空港における再エネ活用型GPU等導入支援（二酸化炭素排出抑制対策事業費等補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYzVMAX) | — | 全国 | 150,000,000円 |
-| 2026-11-30 | [産業車両等の脱炭素化促進事業のうち、空港における脱炭素化促進事業②空港におけるEV・FCV型車両導入事業（二酸化炭素排出抑制対策事業費等補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZDHMA5) | — | 全国 | — |
-| 2026-11-30 | [産業車両等の脱炭素化促進事業のうち、空港における脱炭素化促進事業③空港におけるEV・FCV型車両改造事業（二酸化炭素排出抑制対策事業費等補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZ1GMAX) | — | 全国 | — |
-| 2026-11-30 | [令和６年度　病院勤務者勤務環境改善事業・救急医療体制強化事業（実績報告）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDKBZMA5) | — | 東京都 | — |
-| 2026-11-30 | [【岩手】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdueMAD) | — | 岩手県 | 6,000,000円 |
-| 2026-11-30 | [【沖縄】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe6cMAD) | — | 沖縄県 | 6,000,000円 |
-| 2026-11-30 | [【熊本】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe6YMAT) | — | 熊本県 | 6,000,000円 |
-| 2026-11-30 | [令和６年度病院勤務者勤務環境改善事業・救急医療体制強化事業【仕入控除税額報告】](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWQuMAP) | — | 東京都 | — |
-| 2026-11-30 | [令和８年度二酸化炭素排出抑制対策事業費等補助金（運輸部門等の脱炭素化に向けた先進的システム社会実装促進事業のうち、農業機械の電動化促進事業）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa1gMAD) | — | 全国 | 72,000,000円 |
-| 2026-11-30 | [令和８年度東京都医療ＤＸ人材育成支援事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXvUMAX) | — | 東京都 | 500,000円 |
-| 2026-11-30 | [令和８年度課題解決型製品・サービス等の販路拡大助成](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY36MAH) | — | 東京都 | 1,500,000円 |
-| 2026-11-30 | [観光関連事業者のDX・経営力強化支援事業補助金（令和８年度第２回募集）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeYeMAL) | — | 東京都 | 30,000,000円 |
-| 2026-12-01 | [令和８年度海外商標対策支援助成事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYR2MAP) | — | 東京都 | 5,000,000円 |
 | 2026-12-03 | [「ナトリウムイオン電池に関する技術（特許）動向調査」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000047V4oUAE) | — | 全国 | — |
 | 2026-12-03 | [「自動車用内燃機関技術のグローバル動向調査」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000042PWHUA2) | — | 全国 | — |
 | 2026-12-03 | [令和８年度ゼロエミッション船等の導入支援事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyjMAD) | — | 全国 | — |
@@ -42,7 +23,9 @@
 | 2026-12-11 | [【事前着手】令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（事業Ⅰ/鉄鋼）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003zgNCUAY) | — | 全国 | — |
 | 2026-12-11 | [令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（事業Ⅰ/鉄鋼）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003znYLUAY) | — | 全国 | — |
 | 2026-12-14 | [GX地域共創補助金2026](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003dVevUAE) | — | 全国 | 25,000,000,000円 |
+| 2026-12-14 | [令和８年度展示会出展助成事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXkTMAX) | — | 東京都 | 1,500,000円 |
 | 2026-12-14 | [【令和８年度】INPIT外国出願補助金（中間手続補助）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXmVMAX) | INPIT外国出願補助金（中間手続補助） | 全国 | 500,000円 |
+| 2026-12-15 | [2026年度～2027年度「脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラムおよび戦略的省エネルギー技術革新プログラムの成果把握および分析業務等」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004H0qvUAC) | P21005_脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラム | 全国 | — |
 | 2026-12-15 | [⼩規模事業者持続化補助⾦＜⼀般型 災害支援枠（令和8年熊本地震）＞2次公募【商⼯会地区】](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003tCA5UAM) | — | 熊本県 | 2,000,000円 |
 | 2026-12-15 | [【令和８年度】二酸化炭素排出抑制対策事業費等補助金（低炭素型建材活用新築ZEB支援事業）（三次公募）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003lu8IUAQ) | — | 全国 | 500,000,000円 |
 | 2026-12-15 | [小規模事業者持続化補助金＜一般型 災害支援枠（令和８年熊本地震）＞２次公募【商工会議所地区】](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003iibVUAQ) | — | 熊本県 | 2,000,000円 |
