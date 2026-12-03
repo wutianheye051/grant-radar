@@ -1,19 +1,20 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-02 18:51 (UTC)  
-件数: 135  
-前回からの差分: 新規 0 / 更新 0 / 掲載終了 246
+最終更新: 2026-12-03 22:34 (UTC)  
+件数: 133  
+前回からの差分: 新規 1 / 更新 0 / 掲載終了 250
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
+
+## 新着
+
+- [東京都生産性向上・職場環境整備等支援事業補助金_消費税仕入控除税額報告](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004OKWLUA4)（〜2027-05-31）
 
 ## すべて
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-12-03 | [「ナトリウムイオン電池に関する技術（特許）動向調査」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000047V4oUAE) | — | 全国 | — |
-| 2026-12-03 | [「自動車用内燃機関技術のグローバル動向調査」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000042PWHUA2) | — | 全国 | — |
-| 2026-12-03 | [令和８年度ゼロエミッション船等の導入支援事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyjMAD) | — | 全国 | — |
 | 2026-12-04 | [「次世代バイオものづくり製造基盤技術に関する調査」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000049aA1UAI) | — | 全国 | — |
 | 2026-12-08 | [「太陽光発電導入拡大等技術開発事業」の第3回公募](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe82MAD) | — | 全国 | — |
 | 2026-12-11 | [【事前着手】令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（事業Ⅰ/鉄鋼）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003zgNCUAY) | — | 全国 | — |
@@ -124,6 +125,7 @@
 | 2027-05-31 | [令和８年度　医療分野における業務効率化・職場環境改善支援事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003l6UrUAI) | — | 東京都 | — |
 | 2027-05-31 | [令和８年度　病院勤務者勤務環境改善事業・救急医療体制強化事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003MWE2UAO) | — | 東京都 | — |
 | 2027-05-31 | [令和８年度病院勤務者勤務環境改善事業・救急医療体制強化事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003DRDZUA4) | — | 東京都 | — |
+| 2027-05-31 | [東京都生産性向上・職場環境整備等支援事業補助金_消費税仕入控除税額報告](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004OKWLUA4) | — | 東京都 | — |
 | 2027-05-31 | [東京都生産性向上・職場環境整備等支援事業補助金　消費税仕入控除税額報告](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MP0fUAG) | — | 東京都 | — |
 | 2027-06-30 | [【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH) | — | 全国 | — |
 | 2027-08-31 | [令和8年度診療所診療情報デジタル推進事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY8hMAH) | — | 東京都 | — |
