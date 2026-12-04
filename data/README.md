@@ -1,21 +1,20 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-03 22:34 (UTC)  
+最終更新: 2026-12-04 11:51 (UTC)  
 件数: 133  
-前回からの差分: 新規 1 / 更新 0 / 掲載終了 250
+前回からの差分: 新規 1 / 更新 0 / 掲載終了 251
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
 
 ## 新着
 
-- [東京都生産性向上・職場環境整備等支援事業補助金_消費税仕入控除税額報告](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004OKWLUA4)（〜2027-05-31）
+- [観光関連事業者デジタルシフト応援事業（宿泊税システム導入改修費補助）補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYefMAH)（〜2027-03-31）
 
 ## すべて
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-12-04 | [「次世代バイオものづくり製造基盤技術に関する調査」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000049aA1UAI) | — | 全国 | — |
 | 2026-12-08 | [「太陽光発電導入拡大等技術開発事業」の第3回公募](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe82MAD) | — | 全国 | — |
 | 2026-12-11 | [【事前着手】令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（事業Ⅰ/鉄鋼）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003zgNCUAY) | — | 全国 | — |
 | 2026-12-11 | [令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（事業Ⅰ/鉄鋼）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003znYLUAY) | — | 全国 | — |
@@ -95,6 +94,7 @@
 | 2027-03-31 | [古賀市温室効果ガス排出量可視化システム導入費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYfwMAH) | — | 福岡県 | 150,000円 |
 | 2027-03-31 | [地上基幹放送ネットワーク整備等事業（令和７年度補正予算及び令和８年度当初予算）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXORMA5) | — | 全国 | — |
 | 2027-03-31 | [小郡市企業立地優遇制度](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeTAMA1) | — | 福岡県 | — |
+| 2027-03-31 | [観光関連事業者デジタルシフト応援事業（宿泊税システム導入改修費補助）補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYefMAH) | — | 東京都 | 2,000,000円 |
 | 2027-03-31 | [四日市市中小企業脱炭素経営支援事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004CHdtUAG) | — | 三重県 | — |
 | 2027-03-31 | [深谷市起業家支援事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXqMMAX) | — | 埼玉県 | 200,000円 |
 | 2027-03-31 | [【令和８年度】医療機関等におけるマイナンバーカード利活用推進事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbHxMAL) | — | 東京都 | 141,000円 |

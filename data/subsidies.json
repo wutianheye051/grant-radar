@@ -1,19 +1,6 @@
 [
   {
     "source": "jgrants",
-    "external_id": "a0WfQ0000049aA1UAI",
-    "code": "S-00010046",
-    "title": "「次世代バイオものづくり製造基盤技術に関する調査」の公募",
-    "institution": null,
-    "target_area": "全国",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": null,
-    "accepts_from": "2026-11-18T01:00:00Z",
-    "accepts_until": "2026-12-04T03:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000049aA1UAI"
-  },
-  {
-    "source": "jgrants",
     "external_id": "a0WJ200000CDe82MAD",
     "code": "S-00009732",
     "title": "「太陽光発電導入拡大等技術開発事業」の第3回公募",
@@ -1038,6 +1025,19 @@
     "accepts_from": "2026-08-27T00:00:00Z",
     "accepts_until": "2027-03-31T08:00:00Z",
     "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeTAMA1"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WJ200000CDYefMAH",
+    "code": "S-00008912",
+    "title": "観光関連事業者デジタルシフト応援事業（宿泊税システム導入改修費補助）補助金",
+    "institution": null,
+    "target_area": "東京都",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": 2000000,
+    "accepts_from": "2026-05-18T05:00:00Z",
+    "accepts_until": "2027-03-31T08:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYefMAH"
   },
   {
     "source": "jgrants",
