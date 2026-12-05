@@ -1,15 +1,11 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-04 11:51 (UTC)  
+最終更新: 2026-12-05 04:56 (UTC)  
 件数: 133  
-前回からの差分: 新規 1 / 更新 0 / 掲載終了 251
+前回からの差分: 新規 0 / 更新 0 / 掲載終了 251
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
-
-## 新着
-
-- [観光関連事業者デジタルシフト応援事業（宿泊税システム導入改修費補助）補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYefMAH)（〜2027-03-31）
 
 ## すべて
 
