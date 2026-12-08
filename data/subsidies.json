@@ -1,19 +1,6 @@
 [
   {
     "source": "jgrants",
-    "external_id": "a0WJ200000CDe82MAD",
-    "code": "S-00009732",
-    "title": "「太陽光発電導入拡大等技術開発事業」の第3回公募",
-    "institution": null,
-    "target_area": "全国",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": null,
-    "accepts_from": "2026-10-19T01:00:00Z",
-    "accepts_until": "2026-12-08T03:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe82MAD"
-  },
-  {
-    "source": "jgrants",
     "external_id": "a0WfQ000003zgNCUAY",
     "code": "S-00010014",
     "title": "【事前着手】令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（事業Ⅰ/鉄鋼）",
@@ -479,6 +466,19 @@
     "accepts_from": "2026-10-14T03:00:00Z",
     "accepts_until": "2026-12-31T14:59:00Z",
     "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ePpBUAU"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WfQ000004CX4LUAW",
+    "code": "S-00010058",
+    "title": "「競争的な水素サプライチェーン構築に向けた技術開発事業／総合調査研究／国際園芸博覧会を活用した水素等の情報発信に関する調査研究」の公募",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-12-08T01:00:00Z",
+    "accepts_until": "2027-01-07T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004CX4LUAW"
   },
   {
     "source": "jgrants",
