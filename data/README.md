@@ -1,15 +1,16 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-08 08:50 (UTC)  
-件数: 133  
-前回からの差分: 新規 1 / 更新 0 / 掲載終了 252
+最終更新: 2026-12-09 08:16 (UTC)  
+件数: 136  
+前回からの差分: 新規 2 / 更新 1 / 掲載終了 251
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
 
 ## 新着
 
-- [「競争的な水素サプライチェーン構築に向けた技術開発事業／総合調査研究／国際園芸博覧会を活用した水素等の情報発信に関する調査研究」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004CX4LUAW)（〜2027-01-07）
+- [「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-4：ユースケース創出に向けた大型実証）の追加公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004LT4jUAG)（〜2027-01-25）
+- [令和8年度第２回ふくいの逸品創造ファンド事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004WLztUAG)（〜2027-01-29）
 
 ## すべて
 
@@ -46,6 +47,7 @@
 | 2026-12-28 | [【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH) | — | 全国 | 35,000,000円 |
 | 2026-12-28 | [【久留米市】久留米市キッチンカー導入事業費補助金（令和８年度）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYTvMAP) | — | 福岡県 | 300,000円 |
 | 2026-12-28 | [【久留米市】久留米市小規模事業者デジタル化支援補助金（令和８年度）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbpCMAT) | — | 福岡県 | 200,000円 |
+| 2026-12-28 | [令和６年度　病院勤務者勤務環境改善事業・救急医療体制強化事業（実績報告）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDKBZMA5) | — | 東京都 | — |
 | 2026-12-28 | [在宅人工呼吸器使用難病患者非常用電源設備整備事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDHQZMA5) | — | 全国 | — |
 | 2026-12-28 | [【久留米市】中小企業止水板等設置事業費補助金（令和8年度）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYZ7MAP) | 久留米市中小企業先端設備等導入支援補助金（令和8年度） | 福岡県 | 500,000円 |
 | 2026-12-30 | [令和７年度ＮＢＣ災害・テロ対策設備整備補助事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDQuHMAX) | — | 東京都 | 33,762,000円 |
@@ -58,7 +60,9 @@
 | 2027-01-14 | [令和8年度 中小企業の外国人従業員に対する研修等支援助成金（一般コース）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe4iMAD) | — | 東京都 | 250,000円 |
 | 2027-01-15 | [令和７年度補正予算　商用車等の電動化促進事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP) | — | 全国 | 17,500,000,000円 |
 | 2027-01-20 | [2026年度「ディープテック・スタートアップ支援基金／国際共同研究開発」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeC1MAL) | — | 全国 | — |
+| 2027-01-25 | [「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-4：ユースケース創出に向けた大型実証）の追加公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004LT4jUAG) | — | 全国 | — |
 | 2027-01-29 | [ゼロエミッション実現に向けた経営推進支援事業 助成金](https://www.jgrants-portal.go.jp/subsidy/a0W5h00000ZuemGEAR) | — | 東京都 | 15,000,000円 |
+| 2027-01-29 | [令和8年度第２回ふくいの逸品創造ファンド事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004WLztUAG) | — | 福井県 | 2,000,000円 |
 | 2027-01-29 | [令和７年度（補正）　商用車等の電動化促進事業（建設機械）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXRpMAP) | — | 全国 / 北海道 / 青森県 / 岩手県 / 宮城県 / 秋田県 / 山形県 / 福島県 / 茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 新潟県 / 山梨県 / 長野県 / 富山県 / 石川県 / 福井県 / 岐阜県 / 静岡県 / 愛知県 / 三重県 / 滋賀県 / 京都府 / 大阪府 / 兵庫県 / 奈良県 / 和歌山県 / 鳥取県 / 島根県 / 岡山県 / 広島県 / 山口県 / 徳島県 / 香川県 / 愛媛県 / 高知県 / 福岡県 / 佐賀県 / 長崎県 / 熊本県 / 大分県 / 宮崎県 / 鹿児島県 / 沖縄県 | 1,431,000,000円 |
 | 2027-01-29 | [デジタル証券（セキュリティトークン）市場拡大促進事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDMSsMAP) | — | 東京都 | 7,500,000円 |
 | 2027-01-29 | [令和８年度第２回中小企業デジタル導入促進補助事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ZH5uUAG) | — | 東京都 | 1,500,000円 |

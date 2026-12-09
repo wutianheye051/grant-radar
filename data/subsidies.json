@@ -404,6 +404,19 @@
   },
   {
     "source": "jgrants",
+    "external_id": "a0WJ200000CDKBZMA5",
+    "code": "S-00006124",
+    "title": "令和６年度　病院勤務者勤務環境改善事業・救急医療体制強化事業（実績報告）",
+    "institution": null,
+    "target_area": "東京都",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2024-10-29T15:00:00Z",
+    "accepts_until": "2026-12-28T14:45:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDKBZMA5"
+  },
+  {
+    "source": "jgrants",
     "external_id": "a0WJ200000CDHQZMA5",
     "code": "S-00005733",
     "title": "在宅人工呼吸器使用難病患者非常用電源設備整備事業補助金",
@@ -560,6 +573,19 @@
   },
   {
     "source": "jgrants",
+    "external_id": "a0WfQ000004LT4jUAG",
+    "code": "S-00010078",
+    "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-4：ユースケース創出に向けた大型実証）の追加公募",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-12-09T01:00:00Z",
+    "accepts_until": "2027-01-25T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004LT4jUAG"
+  },
+  {
+    "source": "jgrants",
     "external_id": "a0W5h00000ZuemGEAR",
     "code": "S-00004757",
     "title": "ゼロエミッション実現に向けた経営推進支援事業 助成金",
@@ -570,6 +596,19 @@
     "accepts_from": "2026-05-13T15:00:00Z",
     "accepts_until": "2027-01-29T08:00:00Z",
     "url": "https://www.jgrants-portal.go.jp/subsidy/a0W5h00000ZuemGEAR"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WfQ000004WLztUAG",
+    "code": "S-00010134",
+    "title": "令和8年度第２回ふくいの逸品創造ファンド事業",
+    "institution": null,
+    "target_area": "福井県",
+    "target_employees": "300名以下",
+    "max_amount": 2000000,
+    "accepts_from": "2026-12-01T00:00:00Z",
+    "accepts_until": "2027-01-29T08:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004WLztUAG"
   },
   {
     "source": "jgrants",
