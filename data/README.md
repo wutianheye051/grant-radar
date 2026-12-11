@@ -1,18 +1,23 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-10 11:49 (UTC)  
-件数: 136  
-前回からの差分: 新規 0 / 更新 0 / 掲載終了 251
+最終更新: 2026-12-11 12:33 (UTC)  
+件数: 138  
+前回からの差分: 新規 4 / 更新 0 / 掲載終了 253
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
+
+## 新着
+
+- [【応募事業者】令和８年度 プラスチック等資源循環システム構築実証事業　＜四次公募＞](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PHPxUAO)（〜2027-02-08）
+- [令和8年度「GX戦略地域制度におけるコンビナート等再生に向けた 事業化促進事業」に係る間接補助事業者の公募（二次公募 コンビナート等再生Pre-FEED補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MnxRUAS)（〜2027-01-29）
+- [【事前着手届出】令和８年度GX戦略地域制度におけるコンビナート等再生に向けた事業化促進事業（二次公募 コンビナート等再生Pre-FEED補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MkbNUAS)（〜2027-01-29）
+- [「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-3：ミドルウェア）の追加公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000046M0LUAU)（〜2027-01-12）
 
 ## すべて
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-12-11 | [【事前着手】令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（事業Ⅰ/鉄鋼）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003zgNCUAY) | — | 全国 | — |
-| 2026-12-11 | [令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（事業Ⅰ/鉄鋼）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003znYLUAY) | — | 全国 | — |
 | 2026-12-14 | [GX地域共創補助金2026](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003dVevUAE) | — | 全国 | 25,000,000,000円 |
 | 2026-12-14 | [令和８年度展示会出展助成事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXkTMAX) | — | 東京都 | 1,500,000円 |
 | 2026-12-14 | [【令和８年度】INPIT外国出願補助金（中間手続補助）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXmVMAX) | INPIT外国出願補助金（中間手続補助） | 全国 | 500,000円 |
@@ -49,6 +54,7 @@
 | 2026-12-31 | [令和８年_設備投資_事業化状況報告](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTCMA1) | — | 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県 | 200,000,000円 |
 | 2026-12-31 | [令和８年度　東京都入退院時連携支援事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ePpBUAU) | — | 東京都 | 2,700,000円 |
 | 2027-01-07 | [「競争的な水素サプライチェーン構築に向けた技術開発事業／総合調査研究／国際園芸博覧会を活用した水素等の情報発信に関する調査研究」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004CX4LUAW) | — | 全国 | — |
+| 2027-01-12 | [「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-3：ミドルウェア）の追加公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000046M0LUAU) | — | 全国 | — |
 | 2027-01-14 | [中小企業の外国人従業員に対する研修等支援助成金（ウクライナ避難民採用企業コース）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDK7OMAX) | — | 東京都 | 500,000円 |
 | 2027-01-14 | [中小企業の外国人従業員に対する研修等支援助成金（一般コース）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDK7NMAX) | — | 東京都 | 250,000円 |
 | 2027-01-14 | [令和8年度 中小企業の外国人従業員に対する研修等支援助成金（ウクライナ避難民採用企業コース）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe4nMAD) | — | 東京都 | 500,000円 |
@@ -59,6 +65,8 @@
 | 2027-01-29 | [ゼロエミッション実現に向けた経営推進支援事業 助成金](https://www.jgrants-portal.go.jp/subsidy/a0W5h00000ZuemGEAR) | — | 東京都 | 15,000,000円 |
 | 2027-01-29 | [令和8年度第２回ふくいの逸品創造ファンド事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004WLztUAG) | — | 福井県 | 2,000,000円 |
 | 2027-01-29 | [令和７年度（補正）　商用車等の電動化促進事業（建設機械）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXRpMAP) | — | 全国 / 北海道 / 青森県 / 岩手県 / 宮城県 / 秋田県 / 山形県 / 福島県 / 茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 新潟県 / 山梨県 / 長野県 / 富山県 / 石川県 / 福井県 / 岐阜県 / 静岡県 / 愛知県 / 三重県 / 滋賀県 / 京都府 / 大阪府 / 兵庫県 / 奈良県 / 和歌山県 / 鳥取県 / 島根県 / 岡山県 / 広島県 / 山口県 / 徳島県 / 香川県 / 愛媛県 / 高知県 / 福岡県 / 佐賀県 / 長崎県 / 熊本県 / 大分県 / 宮崎県 / 鹿児島県 / 沖縄県 | 1,431,000,000円 |
+| 2027-01-29 | [【事前着手届出】令和８年度GX戦略地域制度におけるコンビナート等再生に向けた事業化促進事業（二次公募 コンビナート等再生Pre-FEED補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MkbNUAS) | — | 全国 | — |
+| 2027-01-29 | [令和8年度「GX戦略地域制度におけるコンビナート等再生に向けた 事業化促進事業」に係る間接補助事業者の公募（二次公募 コンビナート等再生Pre-FEED補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MnxRUAS) | — | 全国 | 2,766,000,000円 |
 | 2027-01-29 | [デジタル証券（セキュリティトークン）市場拡大促進事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDMSsMAP) | — | 東京都 | 7,500,000円 |
 | 2027-01-29 | [令和８年度第２回中小企業デジタル導入促進補助事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ZH5uUAG) | — | 東京都 | 1,500,000円 |
 | 2027-01-31 | [令和8年度_受動喫煙防止対策助成金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeRiMAL) | — | 全国 | 1,000,000円 |
@@ -66,6 +74,7 @@
 | 2027-01-31 | [岡崎ものづくり支援補助金（共同研究事業）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW2MAP) | — | 愛知県 | 500,000円 |
 | 2027-02-01 | [【さいたま市】令和８年度さいたま市重点対策加速化事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUUMA5) | — | 埼玉県 | — |
 | 2027-02-01 | [【大阪府和泉市】再エネ・省エネ機器設置促進事業補助金（事業者用）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYvPMAX) | — | 大阪府 | — |
+| 2027-02-08 | [【応募事業者】令和８年度 プラスチック等資源循環システム構築実証事業　＜四次公募＞](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PHPxUAO) | — | 全国 / 北海道 / 青森県 / 岩手県 / 宮城県 / 秋田県 / 山形県 / 福島県 / 茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 新潟県 / 山梨県 / 長野県 / 富山県 / 石川県 / 福井県 / 岐阜県 / 静岡県 / 愛知県 / 三重県 / 滋賀県 / 京都府 / 大阪府 / 兵庫県 / 奈良県 / 和歌山県 / 鳥取県 / 島根県 / 岡山県 / 広島県 / 山口県 / 徳島県 / 香川県 / 愛媛県 / 高知県 / 福岡県 / 佐賀県 / 長崎県 / 熊本県 / 大分県 / 宮崎県 / 鹿児島県 / 沖縄県 | — |
 | 2027-02-26 | [【堺市】余剰電力等活用型太陽光発電設備整備事業（堺エネルギー地産地消プロジェクト推進事業補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYCmMAP) | — | 大阪府 | — |
 | 2027-02-26 | [小樽市省エネルギー診断補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyyMAD) | — | 北海道 | 50,000円 |
 | 2027-02-26 | [松戸市事業用省エネルギー設備等導入促進事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddUMAT) | — | 千葉県 | — |
