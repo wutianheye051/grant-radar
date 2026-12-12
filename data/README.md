@@ -1,18 +1,11 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-11 12:33 (UTC)  
+最終更新: 2026-12-12 12:43 (UTC)  
 件数: 138  
-前回からの差分: 新規 4 / 更新 0 / 掲載終了 253
+前回からの差分: 新規 0 / 更新 0 / 掲載終了 253
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
-
-## 新着
-
-- [【応募事業者】令和８年度 プラスチック等資源循環システム構築実証事業　＜四次公募＞](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PHPxUAO)（〜2027-02-08）
-- [令和8年度「GX戦略地域制度におけるコンビナート等再生に向けた 事業化促進事業」に係る間接補助事業者の公募（二次公募 コンビナート等再生Pre-FEED補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MnxRUAS)（〜2027-01-29）
-- [【事前着手届出】令和８年度GX戦略地域制度におけるコンビナート等再生に向けた事業化促進事業（二次公募 コンビナート等再生Pre-FEED補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MkbNUAS)（〜2027-01-29）
-- [「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-3：ミドルウェア）の追加公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000046M0LUAU)（〜2027-01-12）
 
 ## すべて
 
