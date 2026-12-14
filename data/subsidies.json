@@ -1,45 +1,6 @@
 [
   {
     "source": "jgrants",
-    "external_id": "a0WfQ000003dVevUAE",
-    "code": "S-00009912",
-    "title": "GX地域共創補助金2026",
-    "institution": null,
-    "target_area": "全国",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": 25000000000,
-    "accepts_from": "2026-11-09T04:00:00Z",
-    "accepts_until": "2026-12-14T03:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003dVevUAE"
-  },
-  {
-    "source": "jgrants",
-    "external_id": "a0WJ200000CDXkTMAX",
-    "code": "S-00008193",
-    "title": "令和８年度展示会出展助成事業",
-    "institution": null,
-    "target_area": "東京都",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": 1500000,
-    "accepts_from": "2026-11-30T15:00:00Z",
-    "accepts_until": "2026-12-14T07:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXkTMAX"
-  },
-  {
-    "source": "jgrants",
-    "external_id": "a0WJ200000CDXmVMAX",
-    "code": "S-00008216",
-    "title": "【令和８年度】INPIT外国出願補助金（中間手続補助）",
-    "institution": "INPIT外国出願補助金（中間手続補助）",
-    "target_area": "全国",
-    "target_employees": "300名以下",
-    "max_amount": 500000,
-    "accepts_from": "2026-04-01T01:00:00Z",
-    "accepts_until": "2026-12-14T08:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXmVMAX"
-  },
-  {
-    "source": "jgrants",
     "external_id": "a0WfQ000004H0qvUAC",
     "code": "S-00010068",
     "title": "2026年度～2027年度「脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラムおよび戦略的省エネルギー技術革新プログラムの成果把握および分析業務等」の公募",
@@ -560,6 +521,19 @@
   },
   {
     "source": "jgrants",
+    "external_id": "a0WfQ000004XbmTUAS",
+    "code": "S-00010138",
+    "title": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": 4000000000,
+    "accepts_from": "2026-12-14T03:00:00Z",
+    "accepts_until": "2027-01-22T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS"
+  },
+  {
+    "source": "jgrants",
     "external_id": "a0WfQ000004LT4jUAG",
     "code": "S-00010078",
     "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-4：ユースケース創出に向けた大型実証）の追加公募",
@@ -739,6 +713,19 @@
     "accepts_from": "2026-12-11T07:00:00Z",
     "accepts_until": "2027-02-08T07:00:00Z",
     "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PHPxUAO"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WfQ000004F3t9UAC",
+    "code": "S-00010062",
+    "title": "「グリーンイノベーション基金事業の俯瞰及び活用に関する調査」の公募",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-12-14T01:00:00Z",
+    "accepts_until": "2027-02-15T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004F3t9UAC"
   },
   {
     "source": "jgrants",

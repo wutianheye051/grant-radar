@@ -1,19 +1,21 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-13 10:32 (UTC)  
-件数: 138  
-前回からの差分: 新規 0 / 更新 0 / 掲載終了 253
+最終更新: 2026-12-14 11:16 (UTC)  
+件数: 137  
+前回からの差分: 新規 2 / 更新 0 / 掲載終了 256
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
+
+## 新着
+
+- [【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS)（〜2027-01-22）
+- [「グリーンイノベーション基金事業の俯瞰及び活用に関する調査」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004F3t9UAC)（〜2027-02-15）
 
 ## すべて
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-12-14 | [GX地域共創補助金2026](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003dVevUAE) | — | 全国 | 25,000,000,000円 |
-| 2026-12-14 | [令和８年度展示会出展助成事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXkTMAX) | — | 東京都 | 1,500,000円 |
-| 2026-12-14 | [【令和８年度】INPIT外国出願補助金（中間手続補助）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXmVMAX) | INPIT外国出願補助金（中間手続補助） | 全国 | 500,000円 |
 | 2026-12-15 | [2026年度～2027年度「脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラムおよび戦略的省エネルギー技術革新プログラムの成果把握および分析業務等」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004H0qvUAC) | P21005_脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラム | 全国 | — |
 | 2026-12-15 | [⼩規模事業者持続化補助⾦＜⼀般型 災害支援枠（令和8年熊本地震）＞2次公募【商⼯会地区】](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003tCA5UAM) | — | 熊本県 | 2,000,000円 |
 | 2026-12-15 | [【令和８年度】二酸化炭素排出抑制対策事業費等補助金（低炭素型建材活用新築ZEB支援事業）（三次公募）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003lu8IUAQ) | — | 全国 | 500,000,000円 |
@@ -54,6 +56,7 @@
 | 2027-01-14 | [令和8年度 中小企業の外国人従業員に対する研修等支援助成金（一般コース）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe4iMAD) | — | 東京都 | 250,000円 |
 | 2027-01-15 | [令和７年度補正予算　商用車等の電動化促進事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP) | — | 全国 | 17,500,000,000円 |
 | 2027-01-20 | [2026年度「ディープテック・スタートアップ支援基金／国際共同研究開発」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeC1MAL) | — | 全国 | — |
+| 2027-01-22 | [【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS) | — | 全国 | 4,000,000,000円 |
 | 2027-01-25 | [「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-4：ユースケース創出に向けた大型実証）の追加公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004LT4jUAG) | — | 全国 | — |
 | 2027-01-29 | [ゼロエミッション実現に向けた経営推進支援事業 助成金](https://www.jgrants-portal.go.jp/subsidy/a0W5h00000ZuemGEAR) | — | 東京都 | 15,000,000円 |
 | 2027-01-29 | [令和8年度第２回ふくいの逸品創造ファンド事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004WLztUAG) | — | 福井県 | 2,000,000円 |
@@ -68,6 +71,7 @@
 | 2027-02-01 | [【さいたま市】令和８年度さいたま市重点対策加速化事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUUMA5) | — | 埼玉県 | — |
 | 2027-02-01 | [【大阪府和泉市】再エネ・省エネ機器設置促進事業補助金（事業者用）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYvPMAX) | — | 大阪府 | — |
 | 2027-02-08 | [【応募事業者】令和８年度 プラスチック等資源循環システム構築実証事業　＜四次公募＞](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PHPxUAO) | — | 全国 / 北海道 / 青森県 / 岩手県 / 宮城県 / 秋田県 / 山形県 / 福島県 / 茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 新潟県 / 山梨県 / 長野県 / 富山県 / 石川県 / 福井県 / 岐阜県 / 静岡県 / 愛知県 / 三重県 / 滋賀県 / 京都府 / 大阪府 / 兵庫県 / 奈良県 / 和歌山県 / 鳥取県 / 島根県 / 岡山県 / 広島県 / 山口県 / 徳島県 / 香川県 / 愛媛県 / 高知県 / 福岡県 / 佐賀県 / 長崎県 / 熊本県 / 大分県 / 宮崎県 / 鹿児島県 / 沖縄県 | — |
+| 2027-02-15 | [「グリーンイノベーション基金事業の俯瞰及び活用に関する調査」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004F3t9UAC) | — | 全国 | — |
 | 2027-02-26 | [【堺市】余剰電力等活用型太陽光発電設備整備事業（堺エネルギー地産地消プロジェクト推進事業補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYCmMAP) | — | 大阪府 | — |
 | 2027-02-26 | [小樽市省エネルギー診断補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyyMAD) | — | 北海道 | 50,000円 |
 | 2027-02-26 | [松戸市事業用省エネルギー設備等導入促進事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddUMAT) | — | 千葉県 | — |
