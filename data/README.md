@@ -1,26 +1,20 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-14 11:16 (UTC)  
-件数: 137  
-前回からの差分: 新規 2 / 更新 0 / 掲載終了 256
+最終更新: 2026-12-15 17:19 (UTC)  
+件数: 138  
+前回からの差分: 新規 1 / 更新 6 / 掲載終了 256
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
 
 ## 新着
 
-- [【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS)（〜2027-01-22）
-- [「グリーンイノベーション基金事業の俯瞰及び活用に関する調査」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004F3t9UAC)（〜2027-02-15）
+- [令和８年度 国内資源循環体制構築に向けた再エネ関連製品及びベース素材の全体最適化実証事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PoIfUAK)（〜2027-02-15）
 
 ## すべて
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-12-15 | [2026年度～2027年度「脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラムおよび戦略的省エネルギー技術革新プログラムの成果把握および分析業務等」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004H0qvUAC) | P21005_脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラム | 全国 | — |
-| 2026-12-15 | [⼩規模事業者持続化補助⾦＜⼀般型 災害支援枠（令和8年熊本地震）＞2次公募【商⼯会地区】](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003tCA5UAM) | — | 熊本県 | 2,000,000円 |
-| 2026-12-15 | [【令和８年度】二酸化炭素排出抑制対策事業費等補助金（低炭素型建材活用新築ZEB支援事業）（三次公募）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003lu8IUAQ) | — | 全国 | 500,000,000円 |
-| 2026-12-15 | [小規模事業者持続化補助金＜一般型 災害支援枠（令和８年熊本地震）＞２次公募【商工会議所地区】](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003iibVUAQ) | — | 熊本県 | 2,000,000円 |
-| 2026-12-15 | [小規模事業者持続化補助金＜創業型＞ 第４回受付締切](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003kEuHUAU) | — | 全国 | 2,000,000円 |
 | 2026-12-16 | [「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM) | — | 全国 | — |
 | 2026-12-17 | [中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX1KMAX) | — | 東京都 | — |
 | 2026-12-18 | [INPIT事業再編計画支援事業補助金（令和８年度）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYBxMAP) | INPIT事業再編計画支援事業補助金 | 全国 | 6,500,000円 |
@@ -71,14 +65,19 @@
 | 2027-02-01 | [【さいたま市】令和８年度さいたま市重点対策加速化事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUUMA5) | — | 埼玉県 | — |
 | 2027-02-01 | [【大阪府和泉市】再エネ・省エネ機器設置促進事業補助金（事業者用）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYvPMAX) | — | 大阪府 | — |
 | 2027-02-08 | [【応募事業者】令和８年度 プラスチック等資源循環システム構築実証事業　＜四次公募＞](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PHPxUAO) | — | 全国 / 北海道 / 青森県 / 岩手県 / 宮城県 / 秋田県 / 山形県 / 福島県 / 茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 新潟県 / 山梨県 / 長野県 / 富山県 / 石川県 / 福井県 / 岐阜県 / 静岡県 / 愛知県 / 三重県 / 滋賀県 / 京都府 / 大阪府 / 兵庫県 / 奈良県 / 和歌山県 / 鳥取県 / 島根県 / 岡山県 / 広島県 / 山口県 / 徳島県 / 香川県 / 愛媛県 / 高知県 / 福岡県 / 佐賀県 / 長崎県 / 熊本県 / 大分県 / 宮崎県 / 鹿児島県 / 沖縄県 | — |
+| 2027-02-15 | [①省CO2型プラスチック高度リサイクル設備導入事業（バリューチェーン）【令和８年度５次公募】](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYiwMAH) | — | 全国 | 7,297,000,000円 |
+| 2027-02-15 | [②化石資源由来プラスチックを代替する再生可能資源由来素材 の省CO2型製造設備導入事業（バリューチェーン）【令和８年度第５次公募】](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYjRMAX) | — | 全国 | 7,297,000,000円 |
+| 2027-02-15 | [③太陽光パネルリサイクル設備導入事業（バリューチェーン）【令和８年度第５次公募】](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYkCMAX) | — | 全国 | 7,297,000,000円 |
+| 2027-02-15 | [④リチウム蓄電池リサイクル設備導入事業（バリューチェーン）【令和８年度第５次公募】](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYkHMAX) | — | 全国 | 7,297,000,000円 |
+| 2027-02-15 | [⑤金属破砕・選別設備導入事業（バリューチェーン）【第８年度第５次公募】](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYk0MAH) | — | 全国 | 7,297,000,000円 |
 | 2027-02-15 | [「グリーンイノベーション基金事業の俯瞰及び活用に関する調査」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004F3t9UAC) | — | 全国 | — |
+| 2027-02-15 | [令和８年度 国内資源循環体制構築に向けた再エネ関連製品及びベース素材の全体最適化実証事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PoIfUAK) | — | 全国 | — |
 | 2027-02-26 | [【堺市】余剰電力等活用型太陽光発電設備整備事業（堺エネルギー地産地消プロジェクト推進事業補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYCmMAP) | — | 大阪府 | — |
 | 2027-02-26 | [小樽市省エネルギー診断補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyyMAD) | — | 北海道 | 50,000円 |
 | 2027-02-26 | [松戸市事業用省エネルギー設備等導入促進事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddUMAT) | — | 千葉県 | — |
 | 2027-02-26 | [令和８年度都市ガス分野の災害対応・レジリエンス強化に係る支援事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDc0YMAT) | — | 全国 | 130,502,000円 |
 | 2027-02-28 | [【飯塚市】令和8年度外国人材受入環境整備事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXk9MAH) | — | 福岡県 | 150,000円 |
 | 2027-02-28 | [【長野県茅野市】製造業等労務環境改善・競争力強化促進補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY1VMAX) | — | 長野県 | — |
-| 2027-02-28 | [令和8年度 バス事業者人材開発支援奨励金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYnpMAH) | — | 東京都 | 1,900,000円 |
 | 2027-02-28 | [令和６年度補正予算　商用車等の電動化促進事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDL8JMAX) | — | 全国 | 29,500,000,000円 |
 | 2027-02-28 | [令和８年度スキルアップ支援事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXEmMAP) | 中小企業人材スキルアップ支援事業 | 東京都 | 2,500,000円 |
 | 2027-02-28 | [令和８年度資格取得サポート助成金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXMiMAP) | 中小企業人材スキルアップ支援事業 | 東京都 | 1,000,000円 |
@@ -113,6 +112,7 @@
 | 2027-03-31 | [今治市賃貸借型企業立地奨励金（賃借料に対する奨励金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDb87MAD) | — | 愛媛県 | 18,000,000円 |
 | 2027-03-31 | [今治市賃貸借型企業立地奨励金（開設費用に対する奨励金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDb88MAD) | — | 愛媛県 | 5,000,000円 |
 | 2027-03-31 | [今治市雇用促進奨励金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDb89MAD) | — | 愛媛県 | 100,000,000円 |
+| 2027-03-31 | [令和8年度 バス事業者人材開発支援奨励金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYnpMAH) | — | 東京都 | 1,900,000円 |
 | 2027-03-31 | [令和６年度こどもDX推進に向けた医療機関等におけるマイナンバーカード利活用推進事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ20000087jeOMAQ) | — | 東京都 | 141,000円 |
 | 2027-03-31 | [令和７年度こどもDX推進に向けた医療機関等におけるマイナンバーカード利活用推進事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDRArMAP) | — | 東京都 | 141,000円 |
 | 2027-03-31 | [令和７年度病院勤務者勤務環境改善事業・救急医療体制強化事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVm7MAH) | — | 東京都 | — |

@@ -1,71 +1,6 @@
 [
   {
     "source": "jgrants",
-    "external_id": "a0WfQ000004H0qvUAC",
-    "code": "S-00010068",
-    "title": "2026年度～2027年度「脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラムおよび戦略的省エネルギー技術革新プログラムの成果把握および分析業務等」の公募",
-    "institution": "P21005_脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラム",
-    "target_area": "全国",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": null,
-    "accepts_from": "2026-12-01T01:00:00Z",
-    "accepts_until": "2026-12-15T03:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004H0qvUAC"
-  },
-  {
-    "source": "jgrants",
-    "external_id": "a0WfQ000003tCA5UAM",
-    "code": "S-00009997",
-    "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害支援枠（令和8年熊本地震）＞2次公募【商⼯会地区】",
-    "institution": null,
-    "target_area": "熊本県",
-    "target_employees": "20名以下",
-    "max_amount": 2000000,
-    "accepts_from": "2026-11-02T08:00:00Z",
-    "accepts_until": "2026-12-15T08:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003tCA5UAM"
-  },
-  {
-    "source": "jgrants",
-    "external_id": "a0WfQ000003lu8IUAQ",
-    "code": "S-00009961",
-    "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（低炭素型建材活用新築ZEB支援事業）（三次公募）",
-    "institution": null,
-    "target_area": "全国",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": 500000000,
-    "accepts_from": "2026-10-16T06:00:00Z",
-    "accepts_until": "2026-12-15T08:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003lu8IUAQ"
-  },
-  {
-    "source": "jgrants",
-    "external_id": "a0WfQ000003iibVUAQ",
-    "code": "S-00009935",
-    "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和８年熊本地震）＞２次公募【商工会議所地区】",
-    "institution": null,
-    "target_area": "熊本県",
-    "target_employees": "20名以下",
-    "max_amount": 2000000,
-    "accepts_from": "2026-11-02T08:00:00Z",
-    "accepts_until": "2026-12-15T08:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003iibVUAQ"
-  },
-  {
-    "source": "jgrants",
-    "external_id": "a0WfQ000003kEuHUAU",
-    "code": "S-00009944",
-    "title": "小規模事業者持続化補助金＜創業型＞ 第４回受付締切",
-    "institution": null,
-    "target_area": "全国",
-    "target_employees": "20名以下",
-    "max_amount": 2000000,
-    "accepts_from": "2026-11-05T06:00:00Z",
-    "accepts_until": "2026-12-15T08:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003kEuHUAU"
-  },
-  {
-    "source": "jgrants",
     "external_id": "a0WfQ000003qLZhUAM",
     "code": "S-00009985",
     "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
@@ -716,6 +651,71 @@
   },
   {
     "source": "jgrants",
+    "external_id": "a0WJ200000CDYiwMAH",
+    "code": "S-00008991",
+    "title": "①省CO2型プラスチック高度リサイクル設備導入事業（バリューチェーン）【令和８年度５次公募】",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": 7297000000,
+    "accepts_from": "2026-12-15T02:00:00Z",
+    "accepts_until": "2027-02-15T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYiwMAH"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WJ200000CDYjRMAX",
+    "code": "S-00008997",
+    "title": "②化石資源由来プラスチックを代替する再生可能資源由来素材 の省CO2型製造設備導入事業（バリューチェーン）【令和８年度第５次公募】",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": 7297000000,
+    "accepts_from": "2026-12-15T02:00:00Z",
+    "accepts_until": "2027-02-15T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYjRMAX"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WJ200000CDYkCMAX",
+    "code": "S-00009012",
+    "title": "③太陽光パネルリサイクル設備導入事業（バリューチェーン）【令和８年度第５次公募】",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": 7297000000,
+    "accepts_from": "2026-12-15T02:00:00Z",
+    "accepts_until": "2027-02-15T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYkCMAX"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WJ200000CDYkHMAX",
+    "code": "S-00009013",
+    "title": "④リチウム蓄電池リサイクル設備導入事業（バリューチェーン）【令和８年度第５次公募】",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": 7297000000,
+    "accepts_from": "2026-12-15T02:00:00Z",
+    "accepts_until": "2027-02-15T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYkHMAX"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WJ200000CDYk0MAH",
+    "code": "S-00009004",
+    "title": "⑤金属破砕・選別設備導入事業（バリューチェーン）【第８年度第５次公募】",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": 7297000000,
+    "accepts_from": "2026-12-15T02:00:00Z",
+    "accepts_until": "2027-02-15T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYk0MAH"
+  },
+  {
+    "source": "jgrants",
     "external_id": "a0WfQ000004F3t9UAC",
     "code": "S-00010062",
     "title": "「グリーンイノベーション基金事業の俯瞰及び活用に関する調査」の公募",
@@ -726,6 +726,19 @@
     "accepts_from": "2026-12-14T01:00:00Z",
     "accepts_until": "2027-02-15T03:00:00Z",
     "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004F3t9UAC"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WfQ000004PoIfUAK",
+    "code": "S-00010102",
+    "title": "令和８年度 国内資源循環体制構築に向けた再エネ関連製品及びベース素材の全体最適化実証事業",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-12-15T02:00:00Z",
+    "accepts_until": "2027-02-15T05:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PoIfUAK"
   },
   {
     "source": "jgrants",
@@ -804,19 +817,6 @@
     "accepts_from": "2026-03-31T15:00:00Z",
     "accepts_until": "2027-02-28T14:59:00Z",
     "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY1VMAX"
-  },
-  {
-    "source": "jgrants",
-    "external_id": "a0WJ200000CDYnpMAH",
-    "code": "S-00009055",
-    "title": "令和8年度 バス事業者人材開発支援奨励金",
-    "institution": null,
-    "target_area": "東京都",
-    "target_employees": "300名以下",
-    "max_amount": 1900000,
-    "accepts_from": "2026-05-29T05:00:00Z",
-    "accepts_until": "2027-02-28T14:59:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYnpMAH"
   },
   {
     "source": "jgrants",
@@ -1259,6 +1259,19 @@
     "accepts_from": "2026-03-31T15:00:00Z",
     "accepts_until": "2027-03-31T14:59:00Z",
     "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDb89MAD"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WJ200000CDYnpMAH",
+    "code": "S-00009055",
+    "title": "令和8年度 バス事業者人材開発支援奨励金",
+    "institution": null,
+    "target_area": "東京都",
+    "target_employees": "300名以下",
+    "max_amount": 1900000,
+    "accepts_from": "2026-05-29T05:00:00Z",
+    "accepts_until": "2027-03-31T14:59:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYnpMAH"
   },
   {
     "source": "jgrants",
