@@ -1,19 +1,6 @@
 [
   {
     "source": "jgrants",
-    "external_id": "a0WfQ000003qLZhUAM",
-    "code": "S-00009985",
-    "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
-    "institution": null,
-    "target_area": "全国",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": null,
-    "accepts_from": "2026-11-16T01:00:00Z",
-    "accepts_until": "2026-12-16T03:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM"
-  },
-  {
-    "source": "jgrants",
     "external_id": "a0WJ200000CDX1KMAX",
     "code": "S-00007817",
     "title": "中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】",
@@ -219,6 +206,19 @@
     "accepts_from": "2026-08-01T01:00:00Z",
     "accepts_until": "2026-12-25T14:59:00Z",
     "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDderMAD"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WfQ000003qLZhUAM",
+    "code": "S-00009985",
+    "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-11-16T01:00:00Z",
+    "accepts_until": "2026-12-28T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM"
   },
   {
     "source": "jgrants",

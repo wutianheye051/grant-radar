@@ -1,21 +1,16 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-15 17:19 (UTC)  
+最終更新: 2026-12-16 10:27 (UTC)  
 件数: 138  
-前回からの差分: 新規 1 / 更新 6 / 掲載終了 256
+前回からの差分: 新規 0 / 更新 1 / 掲載終了 256
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
-
-## 新着
-
-- [令和８年度 国内資源循環体制構築に向けた再エネ関連製品及びベース素材の全体最適化実証事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PoIfUAK)（〜2027-02-15）
 
 ## すべて
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-12-16 | [「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM) | — | 全国 | — |
 | 2026-12-17 | [中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX1KMAX) | — | 東京都 | — |
 | 2026-12-18 | [INPIT事業再編計画支援事業補助金（令和８年度）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYBxMAP) | INPIT事業再編計画支援事業補助金 | 全国 | 6,500,000円 |
 | 2026-12-18 | [令和８年度　宿泊事業者向け省力化推進事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003wLYbUAM) | — | 東京都 | 8,000,000円 |
@@ -32,6 +27,7 @@
 | 2026-12-25 | [【福井県】令和８年度 Ｖ２Ｈ充放電設備設置支援事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXjxMAH) | — | 福井県 | 100,000円 |
 | 2026-12-25 | [【福井県】電気自動車用充電インフラ整備促進事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXjyMAH) | — | 福井県 | 1,500,000円 |
 | 2026-12-25 | [令和8年度SDS電子化補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDderMAD) | — | 全国 | 1,000,000円 |
+| 2026-12-28 | [「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM) | — | 全国 | — |
 | 2026-12-28 | [【久留米市】中小企業先端設備等導入支援補助金（令和8年度）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbPLMA1) | — | 福岡県 | 5,000,000円 |
 | 2026-12-28 | [【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH) | — | 全国 | 35,000,000円 |
 | 2026-12-28 | [【久留米市】久留米市キッチンカー導入事業費補助金（令和８年度）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYTvMAP) | — | 福岡県 | 300,000円 |
