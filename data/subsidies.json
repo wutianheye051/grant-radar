@@ -781,6 +781,19 @@
   },
   {
     "source": "jgrants",
+    "external_id": "a0WfQ000004SNKLUA4",
+    "code": "S-00010119",
+    "title": "令和８年度医療機関診療情報サイバーセキュリティ対策支援事業（事業拡充用）",
+    "institution": null,
+    "target_area": "東京都",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-12-17T03:00:00Z",
+    "accepts_until": "2027-02-26T14:59:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SNKLUA4"
+  },
+  {
+    "source": "jgrants",
     "external_id": "a0WJ200000CDc0YMAT",
     "code": "S-00009417",
     "title": "令和８年度都市ガス分野の災害対応・レジリエンス強化に係る支援事業費補助金",

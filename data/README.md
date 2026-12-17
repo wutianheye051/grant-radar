@@ -1,11 +1,15 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-16 10:27 (UTC)  
-件数: 138  
-前回からの差分: 新規 0 / 更新 1 / 掲載終了 256
+最終更新: 2026-12-17 03:43 (UTC)  
+件数: 139  
+前回からの差分: 新規 1 / 更新 0 / 掲載終了 256
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
+
+## 新着
+
+- [令和８年度医療機関診療情報サイバーセキュリティ対策支援事業（事業拡充用）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SNKLUA4)（〜2027-02-26）
 
 ## すべて
 
@@ -71,6 +75,7 @@
 | 2027-02-26 | [【堺市】余剰電力等活用型太陽光発電設備整備事業（堺エネルギー地産地消プロジェクト推進事業補助金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYCmMAP) | — | 大阪府 | — |
 | 2027-02-26 | [小樽市省エネルギー診断補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyyMAD) | — | 北海道 | 50,000円 |
 | 2027-02-26 | [松戸市事業用省エネルギー設備等導入促進事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddUMAT) | — | 千葉県 | — |
+| 2027-02-26 | [令和８年度医療機関診療情報サイバーセキュリティ対策支援事業（事業拡充用）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SNKLUA4) | — | 東京都 | — |
 | 2027-02-26 | [令和８年度都市ガス分野の災害対応・レジリエンス強化に係る支援事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDc0YMAT) | — | 全国 | 130,502,000円 |
 | 2027-02-28 | [【飯塚市】令和8年度外国人材受入環境整備事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXk9MAH) | — | 福岡県 | 150,000円 |
 | 2027-02-28 | [【長野県茅野市】製造業等労務環境改善・競争力強化促進補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY1VMAX) | — | 長野県 | — |
