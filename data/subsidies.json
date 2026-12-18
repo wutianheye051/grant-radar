@@ -1,19 +1,6 @@
 [
   {
     "source": "jgrants",
-    "external_id": "a0WJ200000CDX1KMAX",
-    "code": "S-00007817",
-    "title": "中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】",
-    "institution": null,
-    "target_area": "東京都",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": null,
-    "accepts_from": "2026-02-05T05:00:00Z",
-    "accepts_until": "2026-12-17T08:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX1KMAX"
-  },
-  {
-    "source": "jgrants",
     "external_id": "a0WJ200000CDYBxMAP",
     "code": "S-00008543",
     "title": "INPIT事業再編計画支援事業補助金（令和８年度）",

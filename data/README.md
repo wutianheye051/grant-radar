@@ -1,21 +1,16 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-17 03:43 (UTC)  
-件数: 139  
-前回からの差分: 新規 1 / 更新 0 / 掲載終了 256
+最終更新: 2026-12-18 02:57 (UTC)  
+件数: 138  
+前回からの差分: 新規 0 / 更新 0 / 掲載終了 257
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
-
-## 新着
-
-- [令和８年度医療機関診療情報サイバーセキュリティ対策支援事業（事業拡充用）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SNKLUA4)（〜2027-02-26）
 
 ## すべて
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-12-17 | [中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX1KMAX) | — | 東京都 | — |
 | 2026-12-18 | [INPIT事業再編計画支援事業補助金（令和８年度）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYBxMAP) | INPIT事業再編計画支援事業補助金 | 全国 | 6,500,000円 |
 | 2026-12-18 | [令和８年度　宿泊事業者向け省力化推進事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003wLYbUAM) | — | 東京都 | 8,000,000円 |
 | 2026-12-21 | [【令和９年度・第１回】INPIT外国出願補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003xRGzUAM) | INPIT外国出願補助金 | 全国 | 3,000,000円 |
