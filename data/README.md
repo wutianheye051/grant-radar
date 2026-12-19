@@ -1,8 +1,8 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-18 02:57 (UTC)  
-件数: 138  
-前回からの差分: 新規 0 / 更新 0 / 掲載終了 257
+最終更新: 2026-12-19 02:53 (UTC)  
+件数: 136  
+前回からの差分: 新規 0 / 更新 0 / 掲載終了 259
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
@@ -11,8 +11,6 @@
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-12-18 | [INPIT事業再編計画支援事業補助金（令和８年度）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYBxMAP) | INPIT事業再編計画支援事業補助金 | 全国 | 6,500,000円 |
-| 2026-12-18 | [令和８年度　宿泊事業者向け省力化推進事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003wLYbUAM) | — | 東京都 | 8,000,000円 |
 | 2026-12-21 | [【令和９年度・第１回】INPIT外国出願補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003xRGzUAM) | INPIT外国出願補助金 | 全国 | 3,000,000円 |
 | 2026-12-22 | [「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の追加公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000043Od4UAE) | — | 全国 | — |
 | 2026-12-23 | [交通システムの省CO2 化に向けた設備整備事業（鉄道事業等におけるネットワーク型低炭素化促進事業）（三次公募）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003cAFxUAM) | — | 全国 | — |

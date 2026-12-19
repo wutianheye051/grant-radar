@@ -1,32 +1,6 @@
 [
   {
     "source": "jgrants",
-    "external_id": "a0WJ200000CDYBxMAP",
-    "code": "S-00008543",
-    "title": "INPIT事業再編計画支援事業補助金（令和８年度）",
-    "institution": "INPIT事業再編計画支援事業補助金",
-    "target_area": "全国",
-    "target_employees": "901名以上",
-    "max_amount": 6500000,
-    "accepts_from": "2026-04-01T01:00:00Z",
-    "accepts_until": "2026-12-18T08:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYBxMAP"
-  },
-  {
-    "source": "jgrants",
-    "external_id": "a0WfQ000003wLYbUAM",
-    "code": "S-00010005",
-    "title": "令和８年度　宿泊事業者向け省力化推進事業補助金",
-    "institution": null,
-    "target_area": "東京都",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": 8000000,
-    "accepts_from": "2026-11-19T15:00:00Z",
-    "accepts_until": "2026-12-18T14:59:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003wLYbUAM"
-  },
-  {
-    "source": "jgrants",
     "external_id": "a0WfQ000003xRGzUAM",
     "code": "S-00010008",
     "title": "【令和９年度・第１回】INPIT外国出願補助金",
