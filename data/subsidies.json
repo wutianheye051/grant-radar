@@ -1054,6 +1054,19 @@
   },
   {
     "source": "jgrants",
+    "external_id": "a0WfQ000004YQPBUA4",
+    "code": "S-00010144",
+    "title": "旭川市 IT・デザイン関連企業 進出支援補助金",
+    "institution": null,
+    "target_area": "北海道",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-04-01T00:00:00Z",
+    "accepts_until": "2027-03-31T08:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQPBUA4"
+  },
+  {
+    "source": "jgrants",
     "external_id": "a0WJ200000CDYefMAH",
     "code": "S-00008912",
     "title": "観光関連事業者デジタルシフト応援事業（宿泊税システム導入改修費補助）補助金",
@@ -1519,6 +1532,19 @@
     "accepts_from": "2026-04-14T15:00:00Z",
     "accepts_until": "2027-08-31T14:59:00Z",
     "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY8hMAH"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WfQ000004YQ93UAG",
+    "code": "S-00010143",
+    "title": "【北海道旭川市】旭川市工業等振興促進条例に基づく助成等",
+    "institution": null,
+    "target_area": "北海道",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-12-03T00:00:00Z",
+    "accepts_until": "2027-09-30T08:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQ93UAG"
   },
   {
     "source": "jgrants",

@@ -1,11 +1,16 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-20 02:38 (UTC)  
-件数: 136  
-前回からの差分: 新規 0 / 更新 0 / 掲載終了 259
+最終更新: 2026-12-21 02:54 (UTC)  
+件数: 138  
+前回からの差分: 新規 2 / 更新 0 / 掲載終了 259
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
+
+## 新着
+
+- [旭川市 IT・デザイン関連企業 進出支援補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQPBUA4)（〜2027-03-31）
+- [【北海道旭川市】旭川市工業等振興促進条例に基づく助成等](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQ93UAG)（〜2027-09-30）
 
 ## すべて
 
@@ -92,6 +97,7 @@
 | 2027-03-31 | [古賀市温室効果ガス排出量可視化システム導入費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYfwMAH) | — | 福岡県 | 150,000円 |
 | 2027-03-31 | [地上基幹放送ネットワーク整備等事業（令和７年度補正予算及び令和８年度当初予算）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXORMA5) | — | 全国 | — |
 | 2027-03-31 | [小郡市企業立地優遇制度](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeTAMA1) | — | 福岡県 | — |
+| 2027-03-31 | [旭川市 IT・デザイン関連企業 進出支援補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQPBUA4) | — | 北海道 | — |
 | 2027-03-31 | [観光関連事業者デジタルシフト応援事業（宿泊税システム導入改修費補助）補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYefMAH) | — | 東京都 | 2,000,000円 |
 | 2027-03-31 | [四日市市中小企業脱炭素経営支援事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004CHdtUAG) | — | 三重県 | — |
 | 2027-03-31 | [深谷市起業家支援事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXqMMAX) | — | 埼玉県 | 200,000円 |
@@ -128,6 +134,7 @@
 | 2027-05-31 | [東京都生産性向上・職場環境整備等支援事業補助金　消費税仕入控除税額報告](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MP0fUAG) | — | 東京都 | — |
 | 2027-06-30 | [【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（22次締切）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYimMAH) | — | 全国 | — |
 | 2027-08-31 | [令和8年度診療所診療情報デジタル推進事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY8hMAH) | — | 東京都 | — |
+| 2027-09-30 | [【北海道旭川市】旭川市工業等振興促進条例に基づく助成等](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQ93UAG) | — | 北海道 | — |
 | 2028-01-01 | [令和6年度　ES（社員満足度）向上による若手人材確保・定着事業助成金～１年目申請用～](https://www.jgrants-portal.go.jp/subsidy/a0WJ2000000pSPQMA2) | — | 東京都 | 3,000,000円 |
 | 2028-03-31 | [【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（23次締切）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT) | — | 全国 | — |
 | 2028-03-31 | [【三重】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe6AMAT) | — | 三重県 | 6,000,000円 |
