@@ -1,23 +1,16 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-21 02:54 (UTC)  
-件数: 138  
-前回からの差分: 新規 2 / 更新 0 / 掲載終了 259
+最終更新: 2026-12-22 04:38 (UTC)  
+件数: 136  
+前回からの差分: 新規 0 / 更新 1 / 掲載終了 261
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
-
-## 新着
-
-- [旭川市 IT・デザイン関連企業 進出支援補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQPBUA4)（〜2027-03-31）
-- [【北海道旭川市】旭川市工業等振興促進条例に基づく助成等](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQ93UAG)（〜2027-09-30）
 
 ## すべて
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-12-21 | [【令和９年度・第１回】INPIT外国出願補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003xRGzUAM) | INPIT外国出願補助金 | 全国 | 3,000,000円 |
-| 2026-12-22 | [「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の追加公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000043Od4UAE) | — | 全国 | — |
 | 2026-12-23 | [交通システムの省CO2 化に向けた設備整備事業（鉄道事業等におけるネットワーク型低炭素化促進事業）（三次公募）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003cAFxUAM) | — | 全国 | — |
 | 2026-12-23 | [令和８年度_グリーンスローモビリティ等導入促進事業（三次公募）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003rYGLUA2) | — | 全国 | — |
 | 2026-12-24 | [令和８年度 脱炭素成長型経済構造移行推進対策費補助金 （業務用建築物の脱炭素改修加速化事業）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa1bMAD) | — | 全国 | 1,000,000,000円 |
@@ -38,6 +31,7 @@
 | 2026-12-28 | [在宅人工呼吸器使用難病患者非常用電源設備整備事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDHQZMA5) | — | 全国 | — |
 | 2026-12-28 | [【久留米市】中小企業止水板等設置事業費補助金（令和8年度）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYZ7MAP) | 久留米市中小企業先端設備等導入支援補助金（令和8年度） | 福岡県 | 500,000円 |
 | 2026-12-30 | [令和７年度ＮＢＣ災害・テロ対策設備整備補助事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDQuHMAX) | — | 東京都 | 33,762,000円 |
+| 2026-12-31 | [令和７年度補正予算　商用車等の電動化促進事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP) | — | 全国 | 17,500,000,000円 |
 | 2026-12-31 | [令和８年_設備投資_事業化状況報告](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTCMA1) | — | 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県 | 200,000,000円 |
 | 2026-12-31 | [令和８年度　東京都入退院時連携支援事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ePpBUAU) | — | 東京都 | 2,700,000円 |
 | 2027-01-07 | [「競争的な水素サプライチェーン構築に向けた技術開発事業／総合調査研究／国際園芸博覧会を活用した水素等の情報発信に関する調査研究」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004CX4LUAW) | — | 全国 | — |
@@ -46,7 +40,6 @@
 | 2027-01-14 | [中小企業の外国人従業員に対する研修等支援助成金（一般コース）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDK7NMAX) | — | 東京都 | 250,000円 |
 | 2027-01-14 | [令和8年度 中小企業の外国人従業員に対する研修等支援助成金（ウクライナ避難民採用企業コース）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe4nMAD) | — | 東京都 | 500,000円 |
 | 2027-01-14 | [令和8年度 中小企業の外国人従業員に対する研修等支援助成金（一般コース）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe4iMAD) | — | 東京都 | 250,000円 |
-| 2027-01-15 | [令和７年度補正予算　商用車等の電動化促進事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP) | — | 全国 | 17,500,000,000円 |
 | 2027-01-20 | [2026年度「ディープテック・スタートアップ支援基金／国際共同研究開発」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeC1MAL) | — | 全国 | — |
 | 2027-01-22 | [【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS) | — | 全国 | 4,000,000,000円 |
 | 2027-01-25 | [「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-4：ユースケース創出に向けた大型実証）の追加公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004LT4jUAG) | — | 全国 | — |

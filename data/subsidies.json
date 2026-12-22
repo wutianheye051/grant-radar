@@ -1,32 +1,6 @@
 [
   {
     "source": "jgrants",
-    "external_id": "a0WfQ000003xRGzUAM",
-    "code": "S-00010008",
-    "title": "【令和９年度・第１回】INPIT外国出願補助金",
-    "institution": "INPIT外国出願補助金",
-    "target_area": "全国",
-    "target_employees": "300名以下",
-    "max_amount": 3000000,
-    "accepts_from": "2026-11-30T01:00:00Z",
-    "accepts_until": "2026-12-21T08:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003xRGzUAM"
-  },
-  {
-    "source": "jgrants",
-    "external_id": "a0WfQ0000043Od4UAE",
-    "code": "S-00010028",
-    "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の追加公募",
-    "institution": null,
-    "target_area": "全国",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": null,
-    "accepts_from": "2026-11-20T01:00:00Z",
-    "accepts_until": "2026-12-22T03:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000043Od4UAE"
-  },
-  {
-    "source": "jgrants",
     "external_id": "a0WfQ000003cAFxUAM",
     "code": "S-00009905",
     "title": "交通システムの省CO2 化に向けた設備整備事業（鉄道事業等におけるネットワーク型低炭素化促進事業）（三次公募）",
@@ -287,6 +261,19 @@
   },
   {
     "source": "jgrants",
+    "external_id": "a0WJ200000CDWZ9MAP",
+    "code": "S-00007666",
+    "title": "令和７年度補正予算　商用車等の電動化促進事業",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": 17500000000,
+    "accepts_from": "2026-04-24T05:00:00Z",
+    "accepts_until": "2026-12-31T14:59:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP"
+  },
+  {
+    "source": "jgrants",
     "external_id": "a0WJ200000CDaTCMA1",
     "code": "S-00009311",
     "title": "令和８年_設備投資_事業化状況報告",
@@ -388,19 +375,6 @@
     "accepts_from": "2026-04-09T05:00:00Z",
     "accepts_until": "2027-01-14T14:59:00Z",
     "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe4iMAD"
-  },
-  {
-    "source": "jgrants",
-    "external_id": "a0WJ200000CDWZ9MAP",
-    "code": "S-00007666",
-    "title": "令和７年度補正予算　商用車等の電動化促進事業",
-    "institution": null,
-    "target_area": "全国",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": 17500000000,
-    "accepts_from": "2026-04-24T05:00:00Z",
-    "accepts_until": "2027-01-15T14:59:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP"
   },
   {
     "source": "jgrants",
