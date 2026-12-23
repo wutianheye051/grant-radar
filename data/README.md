@@ -1,8 +1,8 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-22 04:38 (UTC)  
-件数: 136  
-前回からの差分: 新規 0 / 更新 1 / 掲載終了 261
+最終更新: 2026-12-23 03:50 (UTC)  
+件数: 134  
+前回からの差分: 新規 0 / 更新 0 / 掲載終了 263
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
@@ -11,8 +11,6 @@
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-12-23 | [交通システムの省CO2 化に向けた設備整備事業（鉄道事業等におけるネットワーク型低炭素化促進事業）（三次公募）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003cAFxUAM) | — | 全国 | — |
-| 2026-12-23 | [令和８年度_グリーンスローモビリティ等導入促進事業（三次公募）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003rYGLUA2) | — | 全国 | — |
 | 2026-12-24 | [令和８年度 脱炭素成長型経済構造移行推進対策費補助金 （業務用建築物の脱炭素改修加速化事業）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa1bMAD) | — | 全国 | 1,000,000,000円 |
 | 2026-12-25 | [【福岡県宗像市】令和8年度 宗像市がんばる中小企業者応援補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddbMAD) | — | 福岡県 | — |
 | 2026-12-25 | [【福岡県宗像市】令和8年度 食のまち宗像推進補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddZMAT) | — | 福岡県 | — |
