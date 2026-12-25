@@ -1,19 +1,23 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-24 03:54 (UTC)  
-件数: 134  
-前回からの差分: 新規 0 / 更新 0 / 掲載終了 263
+最終更新: 2026-12-25 03:40 (UTC)  
+件数: 135  
+前回からの差分: 新規 4 / 更新 0 / 掲載終了 266
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
+
+## 新着
+
+- [令和９年１月募集　サイバーセキュリティ緊急対策促進助成金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI3UAM)（〜2027-01-27）
+- [令和９年１月募集　緊急強化BCP実践促進助成金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI2UAM)（〜2027-01-27）
+- [令和９年１月募集　緊急強化BCP実践促進助成金 連携型](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI1UAM)（〜2027-01-27）
+- [令和８年度勤務環境改善体制医師派遣等推進事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004U5zFUAS)（〜2027-03-31）
 
 ## すべて
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-12-24 | [令和８年度 脱炭素成長型経済構造移行推進対策費補助金 （業務用建築物の脱炭素改修加速化事業）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa1bMAD) | — | 全国 | 1,000,000,000円 |
-| 2026-12-25 | [【福岡県宗像市】令和8年度 宗像市がんばる中小企業者応援補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddbMAD) | — | 福岡県 | — |
-| 2026-12-25 | [【福岡県宗像市】令和8年度 食のまち宗像推進補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddZMAT) | — | 福岡県 | — |
 | 2026-12-25 | [令和8年度第3回 事業承継を契機とした成長支援事業(販路開拓コース)](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000041oIDUAY) | — | 東京都 | 3,000,000円 |
 | 2026-12-25 | [【山形県】令和8年度地域主導型再生可能エネルギー導入支援事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddXMAT) | — | 山形県 | 240,000円 |
 | 2026-12-25 | [【山形県】令和8年度山形県再生可能エネルギー(小水力発電)事業可能性調査事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddWMAT) | — | 山形県 | 750,000円 |
@@ -41,6 +45,9 @@
 | 2027-01-20 | [2026年度「ディープテック・スタートアップ支援基金／国際共同研究開発」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeC1MAL) | — | 全国 | — |
 | 2027-01-22 | [【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS) | — | 全国 | 4,000,000,000円 |
 | 2027-01-25 | [「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-4：ユースケース創出に向けた大型実証）の追加公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004LT4jUAG) | — | 全国 | — |
+| 2027-01-27 | [令和９年１月募集　サイバーセキュリティ緊急対策促進助成金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI3UAM) | — | 茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県 | 7,000,000円 |
+| 2027-01-27 | [令和９年１月募集　緊急強化BCP実践促進助成金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI2UAM) | — | 茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県 | 5,000,000円 |
+| 2027-01-27 | [令和９年１月募集　緊急強化BCP実践促進助成金 連携型](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI1UAM) | — | 茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県 | 10,000,000円 |
 | 2027-01-29 | [ゼロエミッション実現に向けた経営推進支援事業 助成金](https://www.jgrants-portal.go.jp/subsidy/a0W5h00000ZuemGEAR) | — | 東京都 | 15,000,000円 |
 | 2027-01-29 | [令和8年度第２回ふくいの逸品創造ファンド事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004WLztUAG) | — | 福井県 | 2,000,000円 |
 | 2027-01-29 | [令和７年度（補正）　商用車等の電動化促進事業（建設機械）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXRpMAP) | — | 全国 / 北海道 / 青森県 / 岩手県 / 宮城県 / 秋田県 / 山形県 / 福島県 / 茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 新潟県 / 山梨県 / 長野県 / 富山県 / 石川県 / 福井県 / 岐阜県 / 静岡県 / 愛知県 / 三重県 / 滋賀県 / 京都府 / 大阪府 / 兵庫県 / 奈良県 / 和歌山県 / 鳥取県 / 島根県 / 岡山県 / 広島県 / 山口県 / 徳島県 / 香川県 / 愛媛県 / 高知県 / 福岡県 / 佐賀県 / 長崎県 / 熊本県 / 大分県 / 宮崎県 / 鹿児島県 / 沖縄県 | 1,431,000,000円 |
@@ -109,6 +116,7 @@
 | 2027-03-31 | [令和７年度病院勤務者勤務環境改善事業・救急医療体制強化事業](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVm7MAH) | — | 東京都 | — |
 | 2027-03-31 | [令和８年度　地域医療勤務環境改善体制整備事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003poQrUAI) | — | 東京都 | — |
 | 2027-03-31 | [令和８年度　地域医療勤務環境改善体制整備特別事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qEuoUAE) | — | 東京都 | — |
+| 2027-03-31 | [令和８年度勤務環境改善体制医師派遣等推進事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004U5zFUAS) | — | 東京都 | — |
 | 2027-03-31 | [岡崎ものづくり支援補助金（見本市等出展事業）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW4MAP) | — | 愛知県 | 300,000円 |
 | 2027-03-31 | [岡崎市企業再投資促進奨励金（県連携）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW9MAP) | — | 愛知県 | 1,000,000,000円 |
 | 2027-03-31 | [岡崎市工場等（倉庫等）建設奨励金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW8MAP) | — | 愛知県 | 1,000,000,000円 |
