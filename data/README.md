@@ -1,29 +1,21 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-25 03:40 (UTC)  
-件数: 135  
-前回からの差分: 新規 4 / 更新 0 / 掲載終了 266
+最終更新: 2026-12-26 03:38 (UTC)  
+件数: 131  
+前回からの差分: 新規 2 / 更新 0 / 掲載終了 273
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
 
 ## 新着
 
-- [令和９年１月募集　サイバーセキュリティ緊急対策促進助成金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI3UAM)（〜2027-01-27）
-- [令和９年１月募集　緊急強化BCP実践促進助成金](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI2UAM)（〜2027-01-27）
-- [令和９年１月募集　緊急強化BCP実践促進助成金 連携型](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI1UAM)（〜2027-01-27）
-- [令和８年度勤務環境改善体制医師派遣等推進事業](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004U5zFUAS)（〜2027-03-31）
+- [【事前相談分】令和９年度診療所診療情報デジタル推進事業（電子カルテシステムの整備）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004kR2vUAE)（〜2027-03-05）
+- [【事前相談分】令和９年度病院診療情報デジタル推進事業（電子カルテシステムの整備）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SP1BUAW)（〜2027-03-05）
 
 ## すべて
 
 | 受付終了 | 件名 | 実施機関 | 対象地域 | 上限額 |
 |---|---|---|---|---|
-| 2026-12-25 | [令和8年度第3回 事業承継を契機とした成長支援事業(販路開拓コース)](https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000041oIDUAY) | — | 東京都 | 3,000,000円 |
-| 2026-12-25 | [【山形県】令和8年度地域主導型再生可能エネルギー導入支援事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddXMAT) | — | 山形県 | 240,000円 |
-| 2026-12-25 | [【山形県】令和8年度山形県再生可能エネルギー(小水力発電)事業可能性調査事業費補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddWMAT) | — | 山形県 | 750,000円 |
-| 2026-12-25 | [【福井県】令和８年度 Ｖ２Ｈ充放電設備設置支援事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXjxMAH) | — | 福井県 | 100,000円 |
-| 2026-12-25 | [【福井県】電気自動車用充電インフラ整備促進事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXjyMAH) | — | 福井県 | 1,500,000円 |
-| 2026-12-25 | [令和8年度SDS電子化補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDderMAD) | — | 全国 | 1,000,000円 |
 | 2026-12-28 | [「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM) | — | 全国 | — |
 | 2026-12-28 | [【久留米市】中小企業先端設備等導入支援補助金（令和8年度）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbPLMA1) | — | 福岡県 | 5,000,000円 |
 | 2026-12-28 | [【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVkeMAH) | — | 全国 | 35,000,000円 |
@@ -80,6 +72,8 @@
 | 2027-02-28 | [令和８年度資格取得サポート助成金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXMiMAP) | 中小企業人材スキルアップ支援事業 | 東京都 | 1,000,000円 |
 | 2027-03-01 | [【さいたま市】令和８年度さいたま市創エネ・蓄エネ設備導入補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUVMA5) | — | 埼玉県 | — |
 | 2027-03-01 | [川越市中小企業者等物価高騰対策経営改善支援金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY6GMAX) | — | 埼玉県 | 100,000円 |
+| 2027-03-05 | [【事前相談分】令和９年度病院診療情報デジタル推進事業（電子カルテシステムの整備）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SP1BUAW) | — | 東京都 | — |
+| 2027-03-05 | [【事前相談分】令和９年度診療所診療情報デジタル推進事業（電子カルテシステムの整備）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004kR2vUAE) | — | 東京都 | — |
 | 2027-03-17 | [【長野県茅野市】受注及び販路開拓支援事業補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY1kMAH) | — | 長野県 | — |
 | 2027-03-19 | [【さいたま市】令和８年度さいたま市電気自動車等普及促進対策補助金](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUTMA5) | — | 埼玉県 | — |
 | 2027-03-23 | [【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（21次締切）](https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX4vMAH) | — | 全国 | 40,000,000円 |
