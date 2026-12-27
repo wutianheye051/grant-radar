@@ -1,16 +1,11 @@
 # 受付中の公募一覧
 
-最終更新: 2026-12-26 03:38 (UTC)  
+最終更新: 2026-12-27 03:07 (UTC)  
 件数: 131  
-前回からの差分: 新規 2 / 更新 0 / 掲載終了 273
+前回からの差分: 新規 0 / 更新 0 / 掲載終了 273
 
 > このファイルは自動生成されています。
 > 出典: [jGrants 補助金電子申請システム](https://www.jgrants-portal.go.jp/)（[公開API](https://developers.digital.go.jp/documents/jgrants/api/) 経由で取得）
-
-## 新着
-
-- [【事前相談分】令和９年度診療所診療情報デジタル推進事業（電子カルテシステムの整備）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004kR2vUAE)（〜2027-03-05）
-- [【事前相談分】令和９年度病院診療情報デジタル推進事業（電子カルテシステムの整備）](https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SP1BUAW)（〜2027-03-05）
 
 ## すべて
 
