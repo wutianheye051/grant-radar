@@ -1,19 +1,6 @@
 [
   {
     "source": "jgrants",
-    "external_id": "a0WfQ000003qLZhUAM",
-    "code": "S-00009985",
-    "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
-    "institution": null,
-    "target_area": "全国",
-    "target_employees": "従業員数の制約なし",
-    "max_amount": null,
-    "accepts_from": "2026-11-16T01:00:00Z",
-    "accepts_until": "2026-12-28T03:00:00Z",
-    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM"
-  },
-  {
-    "source": "jgrants",
     "external_id": "a0WJ200000CDbPLMA1",
     "code": "S-00009386",
     "title": "【久留米市】中小企業先端設備等導入支援補助金（令和8年度）",
@@ -274,6 +261,45 @@
   },
   {
     "source": "jgrants",
+    "external_id": "a0WfQ000004OExBUAW",
+    "code": "S-00010098",
+    "title": "2027年度「研究開発型スタートアップの起業・経営人材確保等支援事業/ ディープテック分野での人材発掘・起業家育成事業（NEP）/ 躍進コース GX」の公募",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-12-28T01:00:00Z",
+    "accepts_until": "2027-01-26T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004OExBUAW"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WfQ000004OAWzUAO",
+    "code": "S-00010097",
+    "title": "2027年度「研究開発型スタートアップの起業・経営人材確保等支援事業/ ディープテック分野での人材発掘・起業家育成事業（NEP）/ 躍進コース カーブアウト」の公募",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-12-28T01:00:00Z",
+    "accepts_until": "2027-01-26T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004OAWzUAO"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WfQ000004IXpdUAG",
+    "code": "S-00010076",
+    "title": "2027年度「研究開発型スタートアップの起業・経営人材確保等支援事業/ ディープテック分野での人材発掘・起業家育成事業（NEP）/ 躍進コース500・3000」の公募",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-12-28T01:00:00Z",
+    "accepts_until": "2027-01-26T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004IXpdUAG"
+  },
+  {
+    "source": "jgrants",
     "external_id": "a0WfQ000004gVI3UAM",
     "code": "S-00010173",
     "title": "令和９年１月募集　サイバーセキュリティ緊急対策促進助成金",
@@ -310,6 +336,19 @@
     "accepts_from": "2026-12-25T00:00:00Z",
     "accepts_until": "2027-01-27T08:00:00Z",
     "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI1UAM"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WfQ000004THRNUA4",
+    "code": "S-00010124",
+    "title": "「カーボンリサイクル・次世代火力発電等技術開発／CO2分離・回収技術の研究開発」に係る「二酸化炭素固体吸収材等の実用化」及び「二酸化炭素分離膜システム実用化」研究開発の公募",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-12-28T01:00:00Z",
+    "accepts_until": "2027-01-29T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004THRNUA4"
   },
   {
     "source": "jgrants",
@@ -570,6 +609,19 @@
     "accepts_from": "2026-12-15T02:00:00Z",
     "accepts_until": "2027-02-15T05:00:00Z",
     "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PoIfUAK"
+  },
+  {
+    "source": "jgrants",
+    "external_id": "a0WfQ000004dhFhUAI",
+    "code": "S-00010159",
+    "title": "「ポスト5G情報通信システム基盤強化研究開発事業／生成AI基盤モデル開発のあり方及び成果最大化に関する調査」及び「『NEDO懸賞金活用型プログラム／GENIAC-PRIZE』の運営調査・・・」の公募",
+    "institution": null,
+    "target_area": "全国",
+    "target_employees": "従業員数の制約なし",
+    "max_amount": null,
+    "accepts_from": "2026-12-28T01:00:00Z",
+    "accepts_until": "2027-02-26T03:00:00Z",
+    "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004dhFhUAI"
   },
   {
     "source": "jgrants",
