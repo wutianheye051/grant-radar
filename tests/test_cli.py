@@ -57,12 +57,31 @@ def test_collect_writes_outputs(workspace):
 
 @respx.mock
 def test_collect_returns_1_on_partial_failure(workspace):
-    """一部が失敗したら終了コード1。定期実行から異常を検知できるようにする。"""
-    respx.get(API_ENDPOINT).mock(return_value=httpx.Response(500))
+    """一部のキーワードだけ失敗したら終了コード1。取得できた分は出力する。"""
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.params["keyword"] == "IT":
+            return httpx.Response(404)
+        return ok([RECORD])
+
+    respx.get(API_ENDPOINT).mock(side_effect=handler)
+
+    code = main(
+        ["--db", str(workspace / "t.sqlite3"), "collect", "--export", "--min-interval", "0"]
+    )
+
+    assert code == 1
+    assert "テスト補助金" in (workspace / "data" / "README.md").read_text(encoding="utf-8")
+
+
+@respx.mock
+def test_collect_returns_2_when_nothing_was_collected(workspace):
+    """すべて失敗したら終了コード2。提供元の停止を「一部の失敗」として見逃さない。"""
+    respx.get(API_ENDPOINT).mock(return_value=httpx.Response(404))
 
     code = main(["--db", str(workspace / "t.sqlite3"), "collect", "--min-interval", "0"])
 
-    assert code == 1
+    assert code == 2
 
 
 @respx.mock

@@ -65,3 +65,8 @@ class CollectionResult(BaseModel):
     @property
     def succeeded(self) -> bool:
         return not self.errors
+
+    @property
+    def failed_completely(self) -> bool:
+        """失敗があり、1件も取得できなかった。一部の失敗とは区別する。"""
+        return bool(self.errors) and not self.collected

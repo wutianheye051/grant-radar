@@ -105,6 +105,8 @@ def test_other_sources_are_untouched(store):
 
 
 def test_is_open_excludes_finished(store):
+    # 現在時刻で判定すると、テストデータの締切を過ぎた日から失敗するので固定する
+    at = datetime(2026, 9, 1, tzinfo=UTC)
     finished = make_subsidy("A1", accepts_until=datetime(2020, 1, 1, tzinfo=UTC))
-    assert not finished.is_open()
-    assert make_subsidy("A2").is_open()
+    assert not finished.is_open(at)
+    assert make_subsidy("A2").is_open(at)

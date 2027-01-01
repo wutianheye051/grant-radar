@@ -162,8 +162,10 @@ python -m grant_radar.cli list
 | コード | 意味 |
 |---|---|
 | `0` | 正常 |
-| `1` | 一部の収集元で失敗した（取得できた分は保存済み） |
-| `2` | 実行そのものに失敗した |
+| `1` | 一部の収集で失敗した（取得できた分は保存済み） |
+| `2` | すべての収集に失敗した（何も取得できなかった）、または実行そのものに失敗した |
+
+定期実行では、`1` なら取得できた分をコミットして警告を残し、`2` ならジョブを失敗させます。
 
 ---
 
@@ -173,7 +175,7 @@ python -m grant_radar.cli list
 pytest --cov=grant_radar --cov-report=term-missing
 ```
 
-**38件 / カバレッジ 96%。** 外部APIには接続せず、`respx` で応答を模しています。
+**39件 / カバレッジ 96%。** 外部APIには接続せず、`respx` で応答を模しています。
 
 特に重点を置いたのは次の2つです。
 
@@ -197,7 +199,7 @@ src/grant_radar/
   sources/
     base.py          収集元の共通インターフェース
     jgrants.py       jGrants 公式API からの収集
-tests/               38件
+tests/               39件
 data/                収集結果（Actions が毎日更新）
 .github/workflows/
   ci.yml             lint・型チェック・テスト
