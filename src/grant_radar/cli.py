@@ -6,8 +6,8 @@
 
 終了コードは、定期実行から使えるように意味を持たせている。
     0  正常
-    1  一部の収集元で失敗した（取得できた分は保存済み）
-    2  実行そのものに失敗した
+    1  一部の収集で失敗した（取得できた分は保存済み）
+    2  すべての収集に失敗した（何も取得できなかった）、または実行そのものに失敗した
 """
 
 from __future__ import annotations
@@ -20,6 +20,7 @@ from pathlib import Path
 
 from .export import to_markdown, write_csv, write_json
 from .http import HttpClient
+from .models import CollectionResult
 from .sources import REGISTRY
 from .store import Diff, Store, filter_open
 
@@ -51,7 +52,7 @@ def _print_diff(source: str, diff: Diff) -> None:
 
 def cmd_collect(args: argparse.Namespace) -> int:
     store = Store(args.db)
-    exit_code = 0
+    results: list[CollectionResult] = []
     merged = Diff()
 
     with HttpClient(min_interval=args.min_interval) as client:
@@ -65,8 +66,7 @@ def cmd_collect(args: argparse.Namespace) -> int:
             for url, reason in result.skipped:
                 logger.info("%s: 取得を見送り %s（%s）", name, url, reason)
 
-            if not result.succeeded:
-                exit_code = 1
+            results.append(result)
 
             diff = store.apply(result)
             _print_diff(name, diff)
@@ -89,7 +89,20 @@ def cmd_collect(args: argparse.Namespace) -> int:
         )
         print(f"出力しました: {output_dir}/ （受付中 {len(open_subsidies)} 件）")
 
-    return exit_code
+    return _exit_code(results)
+
+
+def _exit_code(results: list[CollectionResult]) -> int:
+    """一部の失敗（1）と、何も取得できなかった失敗（2）を区別する。
+
+    定期実行は 1 なら取得できた分をコミットして続行し、2 ならジョブを失敗させる。
+    両者を同じ値にすると、提供元が止まっていても成功扱いになり気づけない。
+    """
+    if all(result.succeeded for result in results):
+        return 0
+    if all(result.failed_completely for result in results):
+        return 2
+    return 1
 
 
 def cmd_list(args: argparse.Namespace) -> int:

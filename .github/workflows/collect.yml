@@ -38,18 +38,25 @@ jobs:
           key: grant-radar-db-${{ github.run_id }}
           restore-keys: grant-radar-db-
 
-      - name: 収集
-        id: collect
-        run: python -m grant_radar.cli collect --export
-        # 一部の収集元が失敗しても（終了コード1）、取得できた分は出力する。
-        # 全部が失敗した場合（終了コード2）はジョブを失敗させる。
-        continue-on-error: true
+      # Python は起動時のエラー（依存パッケージの不具合など）でも終了コード1を返す。
+      # 次のステップの「1 = 一部の失敗」と混同しないよう、先に起動できることを確かめる。
+      - name: 起動確認
+        run: python -m grant_radar.cli --help > /dev/null
 
-      - name: 収集そのものが失敗した場合は落とす
-        if: steps.collect.outcome == 'failure'
+      - name: 収集
+        # 一部が失敗しても（終了コード1）、取得できた分は出力してコミットする。
+        # 何も取得できなかった場合（終了コード2）はジョブを失敗させる。
         run: |
-          echo "収集に失敗しました。ログを確認してください。"
-          exit 1
+          code=0
+          python -m grant_radar.cli collect --export || code=$?
+          if [ "$code" -eq 1 ]; then
+            echo "::warning::一部の収集に失敗しました。取得できた分だけを出力します。"
+            exit 0
+          fi
+          if [ "$code" -ne 0 ]; then
+            echo "::error::収集に失敗しました。ログを確認してください。"
+          fi
+          exit "$code"
 
       - name: 変更があればコミット
         run: |
